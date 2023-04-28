@@ -15,9 +15,9 @@ The default is going to be 1 ft x 1 ft, so the number that you enter after `scal
 
 This option specifies how many _inches_ apart vertically the design is on the quilt. AKA, how many inches would the sewing machine move upwards from the beginning of the design to start moving horizontally again. 
 
-> `curve True`
+> `curve <Low or High>`
 
-This option will take a design and curve the edges rather than have a sharp corner. You can also say `curve False,` which is equivalent to not writing this option at all. 
+This option will take a design and curve the edges rather than have a sharp corner. "Low" will only curve the corners a little bit, while "High" will make the design like loops.
 
 ## Design
 This is where you can define the actual single line design that gets propagated across the quilt, horizontally and vertically. There are two commands, with arguments given in inches. The design will always start in the middle of the screen, facing direction left. You can think about it like a turtle has a pen taped to them, so you tell the turtle how far to walk or how much to turn, and then it draws a line behind it as it follows your instructions.
